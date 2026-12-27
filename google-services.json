@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "201054039326",
+    "project_id": "nexora-chat-1e650",
+    "storage_bucket": "nexora-chat-1e650.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:201054039326:android:c2e6642abdf449f9b9ad0f",
+        "android_client_info": {
+          "package_name": "com.example.nexora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7mgvVnto9ME95VovhQ0D4-88Or5YNHjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
